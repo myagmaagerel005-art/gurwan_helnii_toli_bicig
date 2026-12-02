@@ -29,27 +29,27 @@
         private void InitializeComponent()
         {
             label1 = new Label();
-            textBox1 = new TextBox();
+            txtSearch = new TextBox();
             label2 = new Label();
-            comboBox1 = new ComboBox();
+            cboLanguage = new ComboBox();
             dataGridView1 = new DataGridView();
-            listBox1 = new ListBox();
-            textBox3 = new TextBox();
-            textBox4 = new TextBox();
-            textBox5 = new TextBox();
-            label3 = new Label();
-            label4 = new Label();
-            label5 = new Label();
-            button1 = new Button();
-            button2 = new Button();
-            button3 = new Button();
-            button4 = new Button();
-            button5 = new Button();
-            statusStrip1 = new StatusStrip();
-            toolStripStatusLabel1 = new ToolStripStatusLabel();
             Англи = new DataGridViewTextBoxColumn();
             Column2 = new DataGridViewTextBoxColumn();
             Column3 = new DataGridViewTextBoxColumn();
+            listBox1 = new ListBox();
+            txtRussian = new TextBox();
+            txtMongolian = new TextBox();
+            txtEnglish = new TextBox();
+            label3 = new Label();
+            label4 = new Label();
+            label5 = new Label();
+            btnAdd = new Button();
+            btnEdit = new Button();
+            btnDelete = new Button();
+            btnClear = new Button();
+            btnSave = new Button();
+            statusStrip1 = new StatusStrip();
+            toolStripStatusLabel1 = new ToolStripStatusLabel();
             label6 = new Label();
             ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
             statusStrip1.SuspendLayout();
@@ -65,13 +65,13 @@
             label1.Text = "Хайх:";
             label1.Click += label1_Click;
             // 
-            // textBox1
+            // txtSearch
             // 
-            textBox1.Location = new Point(63, 12);
-            textBox1.Name = "textBox1";
-            textBox1.Size = new Size(480, 27);
-            textBox1.TabIndex = 1;
-            textBox1.TextChanged += textBox1_TextChanged;
+            txtSearch.Location = new Point(63, 12);
+            txtSearch.Name = "txtSearch";
+            txtSearch.Size = new Size(480, 27);
+            txtSearch.TabIndex = 1;
+            txtSearch.TextChanged += textBox1_TextChanged;
             // 
             // label2
             // 
@@ -82,15 +82,15 @@
             label2.TabIndex = 2;
             label2.Text = "Хэл:";
             // 
-            // comboBox1
+            // cboLanguage
             // 
-            comboBox1.DropDownStyle = ComboBoxStyle.DropDownList;
-            comboBox1.FormattingEnabled = true;
-            comboBox1.Items.AddRange(new object[] { "Бүгд", "", "Англи", "", "Монгол", "", "Орос" });
-            comboBox1.Location = new Point(611, 12);
-            comboBox1.Name = "comboBox1";
-            comboBox1.Size = new Size(151, 28);
-            comboBox1.TabIndex = 3;
+            cboLanguage.DropDownStyle = ComboBoxStyle.DropDownList;
+            cboLanguage.FormattingEnabled = true;
+            cboLanguage.Items.AddRange(new object[] { "Бүгд", "", "Англи", "", "Монгол", "", "Орос" });
+            cboLanguage.Location = new Point(611, 12);
+            cboLanguage.Name = "cboLanguage";
+            cboLanguage.Size = new Size(151, 28);
+            cboLanguage.TabIndex = 3;
             // 
             // dataGridView1
             // 
@@ -104,6 +104,27 @@
             dataGridView1.TabIndex = 4;
             dataGridView1.CellContentClick += dataGridView1_CellContentClick;
             // 
+            // Англи
+            // 
+            Англи.HeaderText = "Англи";
+            Англи.MinimumWidth = 6;
+            Англи.Name = "Англи";
+            Англи.Width = 125;
+            // 
+            // Column2
+            // 
+            Column2.HeaderText = "Монгол";
+            Column2.MinimumWidth = 6;
+            Column2.Name = "Column2";
+            Column2.Width = 125;
+            // 
+            // Column3
+            // 
+            Column3.HeaderText = "Орос";
+            Column3.MinimumWidth = 6;
+            Column3.Name = "Column3";
+            Column3.Width = 125;
+            // 
             // listBox1
             // 
             listBox1.FormattingEnabled = true;
@@ -114,26 +135,26 @@
             listBox1.TabIndex = 6;
             listBox1.SelectedIndexChanged += listBox1_SelectedIndexChanged;
             // 
-            // textBox3
+            // txtRussian
             // 
-            textBox3.Location = new Point(575, 366);
-            textBox3.Name = "textBox3";
-            textBox3.Size = new Size(148, 27);
-            textBox3.TabIndex = 8;
+            txtRussian.Location = new Point(575, 366);
+            txtRussian.Name = "txtRussian";
+            txtRussian.Size = new Size(148, 27);
+            txtRussian.TabIndex = 8;
             // 
-            // textBox4
+            // txtMongolian
             // 
-            textBox4.Location = new Point(307, 366);
-            textBox4.Name = "textBox4";
-            textBox4.Size = new Size(177, 27);
-            textBox4.TabIndex = 9;
+            txtMongolian.Location = new Point(307, 366);
+            txtMongolian.Name = "txtMongolian";
+            txtMongolian.Size = new Size(177, 27);
+            txtMongolian.TabIndex = 9;
             // 
-            // textBox5
+            // txtEnglish
             // 
-            textBox5.Location = new Point(63, 366);
-            textBox5.Name = "textBox5";
-            textBox5.Size = new Size(151, 27);
-            textBox5.TabIndex = 10;
+            txtEnglish.Location = new Point(63, 366);
+            txtEnglish.Name = "txtEnglish";
+            txtEnglish.Size = new Size(151, 27);
+            txtEnglish.TabIndex = 10;
             // 
             // label3
             // 
@@ -162,51 +183,52 @@
             label5.TabIndex = 13;
             label5.Text = "Орос";
             // 
-            // button1
+            // btnAdd
             // 
-            button1.Location = new Point(12, 404);
-            button1.Name = "button1";
-            button1.Size = new Size(94, 29);
-            button1.TabIndex = 14;
-            button1.Text = "＋ Нэмэх";
-            button1.UseVisualStyleBackColor = true;
+            btnAdd.Location = new Point(12, 404);
+            btnAdd.Name = "btnAdd";
+            btnAdd.Size = new Size(94, 29);
+            btnAdd.TabIndex = 14;
+            btnAdd.Text = "＋ Нэмэх";
+            btnAdd.UseVisualStyleBackColor = true;
+            btnAdd.Click += btnAdd_Click_1;
             // 
-            // button2
+            // btnEdit
             // 
-            button2.Location = new Point(143, 404);
-            button2.Name = "button2";
-            button2.Size = new Size(94, 29);
-            button2.TabIndex = 15;
-            button2.Text = "✎ Засах";
-            button2.UseVisualStyleBackColor = true;
+            btnEdit.Location = new Point(143, 404);
+            btnEdit.Name = "btnEdit";
+            btnEdit.Size = new Size(94, 29);
+            btnEdit.TabIndex = 15;
+            btnEdit.Text = "✎ Засах";
+            btnEdit.UseVisualStyleBackColor = true;
             // 
-            // button3
+            // btnDelete
             // 
-            button3.Location = new Point(277, 404);
-            button3.Name = "button3";
-            button3.Size = new Size(94, 29);
-            button3.TabIndex = 16;
-            button3.Text = "▣ Устгах";
-            button3.UseVisualStyleBackColor = true;
+            btnDelete.Location = new Point(277, 404);
+            btnDelete.Name = "btnDelete";
+            btnDelete.Size = new Size(94, 29);
+            btnDelete.TabIndex = 16;
+            btnDelete.Text = "▣ Устгах";
+            btnDelete.UseVisualStyleBackColor = true;
             // 
-            // button4
+            // btnClear
             // 
-            button4.Location = new Point(414, 404);
-            button4.Name = "button4";
-            button4.Size = new Size(99, 29);
-            button4.TabIndex = 17;
-            button4.Text = "\t⟳ Цэвэрлэх";
-            button4.UseVisualStyleBackColor = true;
+            btnClear.Location = new Point(414, 404);
+            btnClear.Name = "btnClear";
+            btnClear.Size = new Size(99, 29);
+            btnClear.TabIndex = 17;
+            btnClear.Text = "\t⟳ Цэвэрлэх";
+            btnClear.UseVisualStyleBackColor = true;
             // 
-            // button5
+            // btnSave
             // 
-            button5.BackColor = Color.FromArgb(192, 255, 192);
-            button5.Location = new Point(535, 404);
-            button5.Name = "button5";
-            button5.Size = new Size(94, 29);
-            button5.TabIndex = 18;
-            button5.Text = "▣ Санах";
-            button5.UseVisualStyleBackColor = false;
+            btnSave.BackColor = Color.FromArgb(192, 255, 192);
+            btnSave.Location = new Point(535, 404);
+            btnSave.Name = "btnSave";
+            btnSave.Size = new Size(94, 29);
+            btnSave.TabIndex = 18;
+            btnSave.Text = "▣ Санах";
+            btnSave.UseVisualStyleBackColor = false;
             // 
             // statusStrip1
             // 
@@ -225,27 +247,6 @@
             toolStripStatusLabel1.Text = "Нийт: 10 үг · Санасан: 0";
             toolStripStatusLabel1.Click += toolStripStatusLabel1_Click;
             // 
-            // Англи
-            // 
-            Англи.HeaderText = "Англи";
-            Англи.MinimumWidth = 6;
-            Англи.Name = "Англи";
-            Англи.Width = 125;
-            // 
-            // Column2
-            // 
-            Column2.HeaderText = "Монгол";
-            Column2.MinimumWidth = 6;
-            Column2.Name = "Column2";
-            Column2.Width = 125;
-            // 
-            // Column3
-            // 
-            Column3.HeaderText = "Орос";
-            Column3.MinimumWidth = 6;
-            Column3.Name = "Column3";
-            Column3.Width = 125;
-            // 
             // label6
             // 
             label6.AutoSize = true;
@@ -263,22 +264,22 @@
             ClientSize = new Size(800, 477);
             Controls.Add(label6);
             Controls.Add(statusStrip1);
-            Controls.Add(button5);
-            Controls.Add(button4);
-            Controls.Add(button3);
-            Controls.Add(button2);
-            Controls.Add(button1);
+            Controls.Add(btnSave);
+            Controls.Add(btnClear);
+            Controls.Add(btnDelete);
+            Controls.Add(btnEdit);
+            Controls.Add(btnAdd);
             Controls.Add(label5);
             Controls.Add(label4);
             Controls.Add(label3);
-            Controls.Add(textBox5);
-            Controls.Add(textBox4);
-            Controls.Add(textBox3);
+            Controls.Add(txtEnglish);
+            Controls.Add(txtMongolian);
+            Controls.Add(txtRussian);
             Controls.Add(listBox1);
             Controls.Add(dataGridView1);
-            Controls.Add(comboBox1);
+            Controls.Add(cboLanguage);
             Controls.Add(label2);
-            Controls.Add(textBox1);
+            Controls.Add(txtSearch);
             Controls.Add(label1);
             Name = "Form1";
             RightToLeftLayout = true;
@@ -294,22 +295,22 @@
         #endregion
 
         private Label label1;
-        private TextBox textBox1;
+        private TextBox txtSearch;
         private Label label2;
-        private ComboBox comboBox1;
+        private ComboBox cboLanguage;
         private DataGridView dataGridView1;
         private ListBox listBox1;
-        private TextBox textBox3;
-        private TextBox textBox4;
-        private TextBox textBox5;
+        private TextBox txtRussian;
+        private TextBox txtMongolian;
+        private TextBox txtEnglish;
         private Label label3;
         private Label label4;
         private Label label5;
-        private Button button1;
-        private Button button2;
-        private Button button3;
-        private Button button4;
-        private Button button5;
+        private Button btnAdd;
+        private Button btnEdit;
+        private Button btnDelete;
+        private Button btnClear;
+        private Button btnSave;
         private StatusStrip statusStrip1;
         private ToolStripStatusLabel toolStripStatusLabel1;
         private DataGridViewTextBoxColumn Англи;
