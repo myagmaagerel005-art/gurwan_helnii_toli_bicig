@@ -51,7 +51,7 @@
             statusStrip1 = new StatusStrip();
             toolStripStatusLabel1 = new ToolStripStatusLabel();
             label6 = new Label();
-            Gerelmaa = new Button();
+            btnAbout = new Button();
             ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
             statusStrip1.SuspendLayout();
             SuspendLayout();
@@ -262,23 +262,23 @@
             label6.TabIndex = 20;
             label6.Text = "Санасан үгс";
             // 
-            // Gerelmaa
+            // btnAbout
             // 
-            Gerelmaa.BackColor = SystemColors.GradientActiveCaption;
-            Gerelmaa.Location = new Point(502, 156);
-            Gerelmaa.Name = "Gerelmaa";
-            Gerelmaa.Size = new Size(153, 40);
-            Gerelmaa.TabIndex = 21;
-            Gerelmaa.Text = "Gerelmaa";
-            Gerelmaa.UseVisualStyleBackColor = false;
-            Gerelmaa.Click += button1_Click;
+            btnAbout.BackColor = SystemColors.GradientActiveCaption;
+            btnAbout.Location = new Point(502, 156);
+            btnAbout.Name = "btnAbout";
+            btnAbout.Size = new Size(153, 40);
+            btnAbout.TabIndex = 21;
+            btnAbout.Text = "Тухай";
+            btnAbout.UseVisualStyleBackColor = false;
+            btnAbout.Click += button1_Click;
             // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 477);
-            Controls.Add(Gerelmaa);
+            Controls.Add(btnAbout);
             Controls.Add(label6);
             Controls.Add(statusStrip1);
             Controls.Add(btnSave);
@@ -334,6 +334,6 @@
         private DataGridViewTextBoxColumn Column2;
         private DataGridViewTextBoxColumn Column3;
         private Label label6;
-        private Button Gerelmaa;
+        private Button btnAbout;
     }
 }

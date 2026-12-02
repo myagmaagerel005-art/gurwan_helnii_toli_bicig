@@ -416,7 +416,17 @@ namespace gurwan_helnii_toli_bicig
 
         private void button1_Click(object sender, EventArgs e)
         {
-
+            MessageBox.Show(
+                "Толь бичиг\n\n" +
+                "Хувилбар: 1.0.0.0\n\n" +
+                "Англи – Орос – Монгол хэлний толь бичиг.\n\n" +
+                "Оюутны код:  M.SW24D035\n" +
+                "Оюутны нэр: M.Gerelmaa\n\n" +
+                "Copyright © 2026",
+                "Програмын тухай",
+                MessageBoxButtons.OK,
+                MessageBoxIcon.Information
+            );
         }
     }
 
