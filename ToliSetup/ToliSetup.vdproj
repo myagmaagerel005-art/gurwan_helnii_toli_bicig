@@ -167,7 +167,7 @@
         "Name" = "8:Microsoft Visual Studio"
         "ProductName" = "8:ToliSetup"
         "ProductCode" = "8:{136D2F92-C543-4BCF-8BC8-990E1820D07A}"
-        "PackageCode" = "8:{ABFC94CB-82AF-4A32-A1C8-ABBE4170BFF3}"
+        "PackageCode" = "8:{54AA91DB-A875-4D91-89CA-2BC6B7EC04FA}"
         "UpgradeCode" = "8:{7F98E5DC-C95B-4B8B-8D97-7E90A6E45746}"
         "AspNetVersion" = "8:2.0.50727.0"
         "RestartWWWService" = "11:FALSE"

@@ -51,6 +51,7 @@
             statusStrip1 = new StatusStrip();
             toolStripStatusLabel1 = new ToolStripStatusLabel();
             label6 = new Label();
+            Gerelmaa = new Button();
             ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
             statusStrip1.SuspendLayout();
             SuspendLayout();
@@ -99,7 +100,7 @@
             dataGridView1.Location = new Point(12, 56);
             dataGridView1.Name = "dataGridView1";
             dataGridView1.RowHeadersWidth = 51;
-            dataGridView1.SelectionMode = DataGridViewSelectionMode.CellSelect;
+            dataGridView1.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
             dataGridView1.Size = new Size(428, 284);
             dataGridView1.TabIndex = 4;
             dataGridView1.CellContentClick += dataGridView1_CellContentClick;
@@ -201,6 +202,7 @@
             btnEdit.TabIndex = 15;
             btnEdit.Text = "✎ Засах";
             btnEdit.UseVisualStyleBackColor = true;
+            btnEdit.Click += btnEdit_Click;
             // 
             // btnDelete
             // 
@@ -210,6 +212,7 @@
             btnDelete.TabIndex = 16;
             btnDelete.Text = "▣ Устгах";
             btnDelete.UseVisualStyleBackColor = true;
+            btnDelete.Click += btnDelete_Click_1;
             // 
             // btnClear
             // 
@@ -219,6 +222,7 @@
             btnClear.TabIndex = 17;
             btnClear.Text = "\t⟳ Цэвэрлэх";
             btnClear.UseVisualStyleBackColor = true;
+            btnClear.Click += btnClear_Click;
             // 
             // btnSave
             // 
@@ -229,6 +233,7 @@
             btnSave.TabIndex = 18;
             btnSave.Text = "▣ Санах";
             btnSave.UseVisualStyleBackColor = false;
+            btnSave.Click += btnSave_Click;
             // 
             // statusStrip1
             // 
@@ -257,11 +262,23 @@
             label6.TabIndex = 20;
             label6.Text = "Санасан үгс";
             // 
+            // Gerelmaa
+            // 
+            Gerelmaa.BackColor = SystemColors.GradientActiveCaption;
+            Gerelmaa.Location = new Point(502, 156);
+            Gerelmaa.Name = "Gerelmaa";
+            Gerelmaa.Size = new Size(153, 40);
+            Gerelmaa.TabIndex = 21;
+            Gerelmaa.Text = "Gerelmaa";
+            Gerelmaa.UseVisualStyleBackColor = false;
+            Gerelmaa.Click += button1_Click;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 477);
+            Controls.Add(Gerelmaa);
             Controls.Add(label6);
             Controls.Add(statusStrip1);
             Controls.Add(btnSave);
@@ -317,5 +334,6 @@
         private DataGridViewTextBoxColumn Column2;
         private DataGridViewTextBoxColumn Column3;
         private Label label6;
+        private Button Gerelmaa;
     }
 }
